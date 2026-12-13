@@ -13,7 +13,10 @@
         "test": "",
         "build": "tsc && vite build",
         "preview": "vite preview",
-        "lint": "eslint . --ext .ts,.tsx"
+        "lint": "oxlint --report-unused-disable-directives",
+        "lint:fix": "oxlint --fix",
+        "format": "oxfmt",
+        "format:check": "oxfmt --check"
     },
     "proxy": "http://localhost:8080",
     "dependencies": {
@@ -23,28 +26,17 @@
         "@tailwindcss/postcss": "^4.3.5",
         "classnames": "^2.5.1",
         "dayjs": "^1.11.23",
-        "eslint": "^10.16.0",
-        "eslint-config-prettier": "^10.1.9",
-        "eslint-plugin-import": "^2.32.0",
-        "eslint-plugin-jsx-a11y": "^6.10.2",
-        "eslint-plugin-react": "^7.37.5",
         "postcss": "^8.5.34",
-        "prettier": "^3.10.2",
         "react": "^19.3.1",
         "react-dom": "^19.3.1",
         "react-hook-form": "^7.93.0"
     },
     "devDependencies": {
-        "@eslint/compat": "^2.1.1",
-        "@eslint/eslintrc": "^3.3.7",
-        "@eslint/js": "^10.0.1",
         "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
-        "@typescript-eslint/eslint-plugin": "^8.74.0",
-        "@typescript-eslint/parser": "^8.74.0",
         "@vitejs/plugin-react": "^6.3.1",
-        "eslint-import-resolver-typescript": "^4.4.6",
-        "globals": "^17.15.0",
+        "oxfmt": "^0.81.0",
+        "oxlint": "^1.96.0",
         "tailwindcss": "^4.3.5",
         "typescript": "^6.0.3",
         "vite": "^8.4.1"
