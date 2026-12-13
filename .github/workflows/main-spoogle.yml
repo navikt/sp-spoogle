@@ -110,7 +110,7 @@ jobs:
         run: |
           ./gradlew clean build :sp-spoogle:jib --build-cache \
             -Pimage.registry="$REGISTRY" \
-            -Pimage.tag=$(date -u +%Y.%m.%d-%H.%M)-$(git rev-parse --short=12 HEAD) \
+            -Pimage.tag="$(date -u +%Y.%m.%d-%H.%M)-$(git rev-parse --short=12 HEAD)" \
             -Djib.console=plain
           ref="$(cat sp-spoogle/build/jib-image.name)@$(cat sp-spoogle/build/jib-image.digest)"
           echo "ref=$ref" >> "$GITHUB_OUTPUT"
