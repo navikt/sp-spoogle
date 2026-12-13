@@ -19,18 +19,18 @@ export const Søk = () => {
                     .finally(() => setLoading(false));
             }}
         >
-            <div className={'flex'}>
+            <div className="flex">
                 <Search
                     htmlSize={50}
                     label="header søk"
-                    variant={'secondary'}
+                    variant="secondary"
                     autoFocus={true}
                     placeholder="Søk etter en id"
                     onChange={(value) => {
                         setSøkestreng(value);
                     }}
                 >
-                    <Search.Button type={'submit'} loading={loading} />
+                    <Search.Button type="submit" loading={loading} />
                 </Search>
             </div>
         </form>

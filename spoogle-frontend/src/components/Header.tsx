@@ -13,9 +13,9 @@ export const Header = () => {
     }, []);
 
     return (
-        <DSHeader className={'flex w-full'}>
-            <DSHeader.Title as={'h1'}>Spoogle</DSHeader.Title>
-            <span className={'mr-auto'} />
+        <DSHeader className="flex w-full">
+            <DSHeader.Title as="h1">Spoogle</DSHeader.Title>
+            <span className="mr-auto" />
             <DSHeader.User name={bruker?.navn ?? 'Ikke innlogget'} description={bruker?.ident} />
         </DSHeader>
     );

@@ -14,7 +14,7 @@ const App = () => {
     return (
         <>
             <Header />
-            <div className={'my-20 flex w-[1000px] flex-1 flex-col items-center gap-10 self-center'}>
+            <div className="my-20 flex w-[1000px] flex-1 flex-col items-center gap-10 self-center">
                 <SøkContextProvider>
                     <Søk />
                     <Main />

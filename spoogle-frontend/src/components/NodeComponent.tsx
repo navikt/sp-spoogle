@@ -17,7 +17,7 @@ export const NodeComponent = ({ node, path }: NodeComponentProps) => {
     const isCurrentClass = currentSøkestreng === node.id ? 'current' : '';
     const isLeaf = node.children.length === 0;
     return (
-        <div className={'w-full'}>
+        <div className="w-full">
             <Accordion>
                 <Accordion.Item defaultOpen={path.includes(node.id)}>
                     <Accordion.Header
@@ -26,11 +26,11 @@ export const NodeComponent = ({ node, path }: NodeComponentProps) => {
                             isCurrentClass ? '!bg-blue-50' : '',
                         )}
                     >
-                        <div className={'flex items-center justify-between'}>
-                            <Tag variant={'neutral'} className={finnVariant(node.type)}>
+                        <div className="flex items-center justify-between">
+                            <Tag variant="neutral" className={finnVariant(node.type)}>
                                 {node.type}
                             </Tag>
-                            <div className={'flex items-center'}>
+                            <div className="flex items-center">
                                 {node.id}
                                 <CopyButton onClick={(e) => e.stopPropagation()} copyText={node.id} />
                             </div>

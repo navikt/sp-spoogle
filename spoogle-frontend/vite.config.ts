@@ -22,7 +22,7 @@ export default defineConfig({
             '/api': {
                 target: 'http://localhost:8080',
                 changeOrigin: true,
-                configure: (proxy, options) => {
+                configure: (_proxy, options) => {
                     options.headers = {
                         ...options.headers,
                         Authorization: `Bearer ${tokenfile?.token}`,
