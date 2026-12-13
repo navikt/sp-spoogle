@@ -48,6 +48,14 @@ jobs:
         run: pnpm run lint
         working-directory: spoogle-frontend
 
+      - name: pnpm run format:check
+        run: pnpm run format:check
+        working-directory: spoogle-frontend
+
+      - name: pnpm run tsc
+        run: pnpm run tsc
+        working-directory: spoogle-frontend
+
       - name: pnpm run build
         run: pnpm run build
         working-directory: spoogle-frontend

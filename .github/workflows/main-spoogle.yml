@@ -76,6 +76,14 @@ jobs:
         run: pnpm run lint
         working-directory: spoogle-frontend
 
+      - name: pnpm run format:check
+        run: pnpm run format:check
+        working-directory: spoogle-frontend
+
+      - name: pnpm run tsc
+        run: pnpm run tsc
+        working-directory: spoogle-frontend
+
       # Frontenden bygges kun her, og pakkes inn i imaget som statiske ressurser.
       - name: pnpm run build
         run: pnpm run build
