@@ -1,10 +1,9 @@
 plugins {
-    id("no.nav.sykepenger.deployable")
+    id("no.nav.sykepenger.gradle-plugins.deployable")
 }
 
 sykepengerDeployable {
     mainClass = "no.nav.helse.opprydding.AppKt"
-    imageName = "${rootProject.name}-opprydding-dev"
 }
 
 dependencies {
@@ -15,7 +14,7 @@ dependencies {
     implementation(libs.kotliquery)
     implementation(libs.hikari)
 
-    testImplementation(project(":spoogle-backend")) // for å få tilgang på db/migrations-filene
+    testImplementation(project(":sp-spoogle")) // for å få tilgang på db/migrations-filene
     testImplementation(libs.tbd.libs.test)
     testImplementation(libs.flyway.core)
     testImplementation(libs.flyway.database.postgresql)

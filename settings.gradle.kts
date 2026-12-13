@@ -1,7 +1,7 @@
-rootProject.name = "spoogle"
+rootProject.name = "sp-spoogle-parent"
 include(
-    "spoogle-backend",
-    "spoogle-opprydding-dev",
+    "sp-spoogle",
+    "opprydding-dev",
 )
 
 // Sett opp repositories basert på om vi kjører i CI eller ikke

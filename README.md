@@ -13,9 +13,11 @@ Søk etter en identifikator fra sykepengebehandlingen og se hva den henger samme
 
 | Modul | Hva den gjør |
 |---|---|
-| [spoogle-backend](spoogle-backend) | Appen `spoogle`. Lytter på rapiden, lagrer koblingene og har søke-API-et. Serverer frontenden. |
+| [sp-spoogle](sp-spoogle) | Appen `spoogle`. Lytter på rapiden, lagrer koblingene og har søke-API-et. Serverer frontenden. |
 | [spoogle-frontend](spoogle-frontend) | Webgrensesnittet for søk. Bygges inn i backenden. |
-| [spoogle-opprydding-dev](spoogle-opprydding-dev) | Sletter testpersoner fra databasen i dev når den får `slett_person` på rapiden. |
+| [opprydding-dev](opprydding-dev) | Appen `spoogle-opprydding-dev`. Sletter testpersoner fra databasen i dev når den får `slett_person` på rapiden. |
+
+Imagene heter `sp-spoogle` og `sp-spoogle-opprydding-dev` etter repoet. Nais-applikasjonene heter av historiske grunner `spoogle` og `spoogle-opprydding-dev`, og ikke `sp-spoogle` og `sp-spoogle-opprydding-dev`.
 
 ## Integrasjoner
 
