@@ -1,17 +1,20 @@
 import './App.css';
+
 import '@navikt/ds-css';
 import React from 'react';
-import { Header } from './components/Header';
-import { Søk } from './components/Søk';
-import { NodeComponent } from './components/NodeComponent';
+
 import { Alert } from '@navikt/ds-react';
+
+import { Header } from './components/Header';
+import { NodeComponent } from './components/NodeComponent';
+import { Søk } from './components/Søk';
 import { Resultattype, SøkContextProvider, useSøkeresultat } from './state/providers';
 
 const App = () => {
     return (
         <>
             <Header />
-            <div className={'flex flex-1 self-center items-center flex-col w-[1000px] gap-10 my-20'}>
+            <div className={'my-20 flex w-[1000px] flex-1 flex-col items-center gap-10 self-center'}>
                 <SøkContextProvider>
                     <Søk />
                     <Main />

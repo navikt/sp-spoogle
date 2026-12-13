@@ -1,5 +1,6 @@
 import { readFile } from 'node:fs/promises';
 import { defineConfig } from 'vite';
+
 import react from '@vitejs/plugin-react';
 
 // testtoken.json er valgfri og finnes kun lokalt, så den leses ved kjøring i stedet for å importeres

@@ -6,8 +6,8 @@ export declare type Bruker = {
 };
 
 export type Node = {
-    id: string
-    type: string
-    children: Node[]
-    ugyldig_fra: string | null
-}
+    id: string;
+    type: string;
+    children: Node[];
+    ugyldig_fra: string | null;
+};

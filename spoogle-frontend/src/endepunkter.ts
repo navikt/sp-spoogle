@@ -7,11 +7,11 @@ export interface TreeResponse {
 export const søk = (id: string): Promise<TreeResponse | null> =>
     fetch(`/api/sok/${id}`)
         .then(async (response) => {
-            if (!response.ok) return null
+            if (!response.ok) return null;
             return await response.json();
         })
         .then((data) => data as TreeResponse)
-        .catch(() => null)
+        .catch(() => null);
 export const fetchBruker = () =>
     fetch('/api/bruker', {})
         .then((response) => response.json())

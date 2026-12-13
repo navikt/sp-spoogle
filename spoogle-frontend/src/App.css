@@ -1,24 +1,24 @@
-@import "tailwindcss";
+@import 'tailwindcss';
 
 #root {
-  display: flex;
-  flex-direction: column;
-  height: 100%;
-  flex: 1;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    flex: 1;
 }
 
 html,
 body {
-  height: 100vh;
+    height: 100vh;
 }
 
 body {
-  background-color: var(--a-bg-default);
-  font-family: 'Source Sans Pro', Helvetica, sans-serif;
+    background-color: var(--a-bg-default);
+    font-family: 'Source Sans Pro', Helvetica, sans-serif;
 }
 
 :root {
-  --ekspandert-warning-background: #fffaf3;
+    --ekspandert-warning-background: #fffaf3;
 }
 
 .navds-accordion__header:hover {
@@ -35,7 +35,7 @@ span.navds-accordion__header-content {
 }
 
 .navds-accordion__content {
-  padding-right: 0 !important;
+    padding-right: 0 !important;
 }
 
 .navds-accordion__header:hover .navds-accordion__icon-wrapper {

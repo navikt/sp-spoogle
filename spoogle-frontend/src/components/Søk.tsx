@@ -1,21 +1,24 @@
-import { Search } from '@navikt/ds-react';
 import React, { useState } from 'react';
+
+import { Search } from '@navikt/ds-react';
+
 import { søk } from '../endepunkter';
 import { useSetSøkeresultat } from '../state/providers';
 
 export const Søk = () => {
     const setSøkeresultat = useSetSøkeresultat();
-    const [loading, setLoading] = useState(false)
-    const [søkestreng, setSøkestreng] = useState<string>('')
+    const [loading, setLoading] = useState(false);
+    const [søkestreng, setSøkestreng] = useState<string>('');
     return (
-        <form onSubmit={async (e) => {
-            e.preventDefault()
-            setLoading(true)
-            return søk(søkestreng)
-                .then((response) => setSøkeresultat(response))
-                .finally(() => setLoading(false));
-
-        }}>
+        <form
+            onSubmit={async (e) => {
+                e.preventDefault();
+                setLoading(true);
+                return søk(søkestreng)
+                    .then((response) => setSøkeresultat(response))
+                    .finally(() => setLoading(false));
+            }}
+        >
             <div className={'flex'}>
                 <Search
                     htmlSize={50}
@@ -23,11 +26,13 @@ export const Søk = () => {
                     variant={'secondary'}
                     autoFocus={true}
                     placeholder="Søk etter en id"
-                    onChange={(value) => {setSøkestreng(value)}}>
-                    <Search.Button type={"submit"} loading={loading}/>
+                    onChange={(value) => {
+                        setSøkestreng(value);
+                    }}
+                >
+                    <Search.Button type={'submit'} loading={loading} />
                 </Search>
             </div>
-
         </form>
     );
 };

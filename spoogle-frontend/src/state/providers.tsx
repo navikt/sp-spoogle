@@ -1,5 +1,6 @@
-import { TreeResponse } from '../endepunkter';
 import React, { createContext, PropsWithChildren, useContext, useState } from 'react';
+
+import { TreeResponse } from '../endepunkter';
 
 export const enum Resultattype {
     SøkIkkeUtførtType,
