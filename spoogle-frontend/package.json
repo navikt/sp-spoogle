@@ -13,6 +13,7 @@
         "test": "",
         "build": "tsc && vite build",
         "preview": "vite preview",
+        "tsc": "tsc",
         "lint": "oxlint --report-unused-disable-directives",
         "lint:fix": "oxlint --fix",
         "format": "oxfmt",
