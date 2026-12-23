@@ -8,10 +8,10 @@ import io.ktor.server.routing.get
 import no.nav.helse.spoogle.Bruker
 import no.nav.helse.spoogle.BrukerException
 import no.nav.helse.spoogle.ITreeService
+import no.nav.sykepenger.libs.logging.Oppslagslogger
 import org.intellij.lang.annotations.Language
-import org.slf4j.LoggerFactory
 
-private val auditlogg = LoggerFactory.getLogger("auditLogger")
+private val oppslagslogger = Oppslagslogger(deviceProduct = "Spoogle", name = "personoppslag")
 
 internal fun Route.treRoutes(
     service: ITreeService,
@@ -30,7 +30,7 @@ internal fun Route.treRoutes(
         val requestPath = call.request.path()
 
         val tre = service.finnTre(id)
-        auditlogg.info("end=${System.currentTimeMillis()} duid=$id suid=${bruker.ident()} request=$requestPath")
+        oppslagslogger.logg(eventClassId = "audit:access", suid = bruker.ident(), duid = id, "request" to requestPath)
         val treJson = tre?.toJson() ?: return@get call.respond(HttpStatusCode.NotFound)
 
         val stiFraRotTilId = tre.pathTo(id)

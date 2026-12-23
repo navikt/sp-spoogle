@@ -16,9 +16,7 @@ dependencies {
     implementation(libs.flyway.core)
     implementation(libs.flyway.database.postgresql)
 
-    implementation(libs.logback.syslog4j) {
-        exclude(group = "ch.qos.logback")
-    }
+    implementation(libs.sp.libs.logging)
 
     implementation(libs.ktor.server.core.jvm)
     implementation(libs.ktor.server.netty.jvm)

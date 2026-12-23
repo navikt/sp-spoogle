@@ -4,7 +4,6 @@ google-cloud-sql-socket-factory = "1.31.3"
 hikari = "7.1.0"
 kotlin = "2.5.0"
 kotliquery = "1.9.1"
-logback-syslog4j = "1.0.0"
 mock-oauth2-server = "8.1.0"
 postgresql = "42.7.15"
 rapids-and-rivers = "2026120808331796715208"
@@ -37,10 +36,10 @@ ktor-server-netty-jvm = { module = "io.ktor:ktor-server-netty-jvm" }
 ktor-server-status-pages = { module = "io.ktor:ktor-server-status-pages" }
 ktor-server-test-host = { module = "io.ktor:ktor-server-test-host" }
 jackson-kotlin = { module = "tools.jackson.module:jackson-module-kotlin" }
-logback-syslog4j = { module = "com.papertrailapp:logback-syslog4j", version.ref = "logback-syslog4j" }
 mock-oauth2-server = { module = "no.nav.security:mock-oauth2-server", version.ref = "mock-oauth2-server" }
 postgresql = { module = "org.postgresql:postgresql", version.ref = "postgresql" }
 rapids-and-rivers = { module = "com.github.navikt:rapids-and-rivers", version.ref = "rapids-and-rivers" }
+sp-libs-logging = "no.nav.sykepenger.libs:sp-libs-logging:20261223.1418"
 tbd-libs-test = { module = "com.github.navikt.tbd-libs:rapids-and-rivers-test", version.ref = "tbd-libs" }
 testcontainers-postgresql = { module = "org.testcontainers:testcontainers-postgresql", version.ref = "testcontainers-postgresql" }
 token-validation-ktor = { module = "no.nav.security:token-validation-ktor-v3", version.ref = "token-validation-ktor" }
