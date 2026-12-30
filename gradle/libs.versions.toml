@@ -10,7 +10,7 @@ rapids-and-rivers = "2026120808331796715208"
 sykepengerGradlePlugins = "20261214.0829"
 tbd-libs = "20261213.0952"
 testcontainers-postgresql = "2.0.5"
-token-validation-ktor = "7.1.0"
+token-validation-ktor = "7.1.10"
 
 [libraries]
 flyway-core = { module = "org.flywaydb:flyway-core", version.ref = "flyway" }
